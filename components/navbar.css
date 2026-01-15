@@ -1,0 +1,33 @@
+#logo {
+	width: 90px;
+	height:80px;
+}
+
+.navbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: white;
+	padding-left: 40px;
+	padding-right: 40px;
+}
+
+.navbar .links {
+	display: flex;
+	align-items: center;
+	gap: 2rem;
+	text-transform: uppercase;
+}
+
+.navbar .links a {
+	color: #626C93;
+	font-weight: bold;
+	padding: 0.5rem 0;
+	border-bottom: solid 2px transparent;
+	transition: all 0.3s;
+	text-decoration: none;
+}
+
+.navbar .links a:hover {
+  border-bottom: solid 2px #886176;
+}
